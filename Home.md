@@ -1,1 +1,1 @@
-Welcome to the basashi-tabetai wiki!
+バサシタベタイの wiki
