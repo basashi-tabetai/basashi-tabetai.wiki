@@ -1,1 +1,6 @@
 - https://blog.abekoh.dev/posts/isucon13
+ - Cloud Profiler/Tracer
+ - tbls
+ - zerolog
+ - Ansible
+ - NewRelic
