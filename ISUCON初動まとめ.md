@@ -34,3 +34,7 @@ Ansible化するかどうかはまた検討
 
 ---
 ### クラウドネイティブな場合
+- （リポジトリが与えられている場合は不要）
+- bastionサーバ or local上にcloudwatch logsをtail
+  - ここでkataribe or alpを実施
+  - もしくは、CloudWatch Logs Insights
